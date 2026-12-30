@@ -1,0 +1,22 @@
+[
+  {
+    "transform": "original",
+    "score": 0.7237025499343872,
+    "face_count": 1
+  },
+  {
+    "transform": "jpeg85",
+    "score": 0.5989326238632202,
+    "face_count": 1
+  },
+  {
+    "transform": "jpeg50",
+    "score": 0.5909394025802612,
+    "face_count": 1
+  },
+  {
+    "transform": "center crop",
+    "score": 0.7237025499343872,
+    "face_count": 1
+  }
+]

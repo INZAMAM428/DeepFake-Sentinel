@@ -1,0 +1,346 @@
+{
+  "model_revision": "4ea3d66dfb1bedca29727c6a0c6fa061d5f3f9c9",
+  "threshold": 0.5,
+  "dataset": "DeepGuard paired subset",
+  "summary": {
+    "total": 64,
+    "scored": 60,
+    "counts": {
+      "real": 32,
+      "fake": 32
+    },
+    "abstained": {
+      "real": 2,
+      "fake": 2
+    },
+    "auroc": 0.6577777777777778,
+    "average_precision": 0.7363035604106969,
+    "balanced_accuracy": 0.55,
+    "tn": 16,
+    "fp": 14,
+    "fn": 13,
+    "tp": 17
+  },
+  "results": [
+    {
+      "label": "real",
+      "score": 0.5281453132629395,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.31395429372787476,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.15263687074184418,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.7697502374649048,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.2855437397956848,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.7060723304748535,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.1441357135772705,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.818140983581543,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": null,
+      "faces": 0
+    },
+    {
+      "label": "fake",
+      "score": 0.6805866360664368,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.16023090481758118,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.11863638460636139,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.7428937554359436,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.8178001642227173,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.5088663101196289,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.17234189808368683,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.5042708516120911,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.7621663808822632,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.794870913028717,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.8927867412567139,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.6760468482971191,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.7142139673233032,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.5720455646514893,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": null,
+      "faces": 0
+    },
+    {
+      "label": "real",
+      "score": 0.28307417035102844,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.8294321298599243,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.08208273351192474,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.3893665671348572,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.7289284467697144,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.8303862810134888,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.21345265209674835,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.41412457823753357,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.7445041537284851,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.7924801111221313,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.2759137451648712,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.8286515474319458,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": null,
+      "faces": 0
+    },
+    {
+      "label": "fake",
+      "score": 0.6331278085708618,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.08871059864759445,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.07725969702005386,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.7164731025695801,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.7514777779579163,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.6785660982131958,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.8587320446968079,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.6194711327552795,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.7866973876953125,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.08781358599662781,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.1047111302614212,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.10605840384960175,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.2562972903251648,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.08581145852804184,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.09016647189855576,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.41602984070777893,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.5760307312011719,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.19260641932487488,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.21730709075927734,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.2313457429409027,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.1787448227405548,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.5820921063423157,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.44442760944366455,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.09129540622234344,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": 0.08673190325498581,
+      "faces": 1
+    },
+    {
+      "label": "real",
+      "score": 0.5972087383270264,
+      "faces": 1
+    },
+    {
+      "label": "fake",
+      "score": null,
+      "faces": 0
+    }
+  ]
+}

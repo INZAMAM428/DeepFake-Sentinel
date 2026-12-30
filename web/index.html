@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DeepFake Sentinel · Media review</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <div class="symbol">◈</div>
+        DeepFake <b>Sentinel</b>
+      </div>
+      <div class="row">
+        <span class="local">● &nbsp; Local processing</span
+        ><button id="example">Load example</button
+        ><button class="main" id="pick">↑ &nbsp; Open media</button>
+      </div>
+    </header>
+    <main>
+      <div class="bar head">
+        <div>
+          <h1>Media analysis</h1>
+          <div id="status" role="status">Loading sample…</div>
+        </div>
+        <div class="row settings">
+          <label
+            >Video samples
+            <select id="count">
+              <option>6</option>
+              <option selected>12</option>
+              <option>24</option>
+              <option>32</option>
+            </select></label
+          ><label
+            ><input id="explain" type="checkbox" checked /> Explain peak</label
+          ><button id="clear">Clear</button>
+        </div>
+      </div>
+      <input
+        hidden
+        id="file"
+        type="file"
+        accept=".png,.jpg,.jpeg,.bmp,.webp,.mp4,.avi,.mov,.m4v,.webm"
+      />
+      <div id="empty">
+        Drop an image or video here, or use Open media.
+        <p>
+          JPEG, PNG, WebP, BMP, MP4, MOV, WebM or AVI · Up to 80 MiB and five
+          minutes
+        </p>
+      </div>
+      <div id="review" hidden>
+        <div class="layout">
+          <section>
+            <div class="bar">
+              <h2 id="name"></h2>
+              <div class="row">
+                <button id="original">Original</button
+                ><button id="detect" class="active">Face box</button>
+              </div>
+            </div>
+            <div id="stage">
+              <div id="photo">
+                <img id="frame" alt="Selected media frame" />
+                <div id="box" hidden></div>
+              </div>
+            </div>
+            <div class="bar meta">
+              <span id="detail"></span><span id="where"></span>
+            </div>
+          </section>
+          <aside>
+            <section class="panel">
+              <div class="bar">
+                <h2>Model response</h2>
+                <span class="pill">ViT · FP32</span>
+              </div>
+              <div class="body">
+                <div class="score">
+                  <div>
+                    <span class="label" id="scoreTitle">Model score</span>
+                    <div id="score"></div>
+                  </div>
+                  <div id="mark"></div>
+                </div>
+                <div class="track"><div id="fill"></div></div>
+                <div class="ends"><span>Lower</span><span>Higher</span></div>
+                <div class="stats">
+                  <div>Frames scored<strong id="coverage"></strong></div>
+                  <div>Peak score<strong id="peak"></strong></div>
+                  <div>Selected frame<strong id="selected"></strong></div>
+                </div>
+                <p id="caution"></p>
+              </div>
+            </section>
+            <section>
+              <div class="bar">
+                <h2>Occlusion sensitivity</h2>
+                <button id="jump">View peak</button>
+              </div>
+              <div class="body explain">
+                <div id="map">
+                  <img id="crop" alt="Peak face crop" />
+                  <div id="tiles"></div>
+                </div>
+                <div>
+                  <strong id="caption">Score change</strong>
+                  <p id="description"></p>
+                  <small id="legend"
+                    >Hover or focus a tile for its score change.</small
+                  >
+                </div>
+              </div>
+            </section>
+          </aside>
+        </div>
+        <section id="timeline" hidden>
+          <div class="bar">
+            <h2>Sampled frames</h2>
+            <span>Choose a frame to inspect</span>
+          </div>
+          <div id="strip"></div>
+        </section>
+        <div class="bar actions">
+          <div id="advice">
+            Investigative aid only. Verify provenance independently.
+          </div>
+          <div class="row">
+            <button id="csv">Export CSV</button
+            ><button class="main" id="json">Export JSON ↓</button>
+          </div>
+        </div>
+      </div>
+      <footer>
+        Files are processed on this computer. Only the largest detected frontal
+        face is scored. Audio is excluded.
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

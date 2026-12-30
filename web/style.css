@@ -1,0 +1,400 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0b1017;
+  color: #e5eaf1;
+  --line: #2a3441;
+  --muted: #a0aebe;
+  --a: #71e0d0;
+  font:
+    14px system-ui,
+    sans-serif;
+}
+[hidden] {
+  display: none !important;
+}
+header,
+.bar,
+.row,
+.brand,
+.ends,
+.score,
+.actions,
+.explain {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header,
+.bar,
+.score,
+.ends {
+  justify-content: space-between;
+}
+header {
+  background: #101720;
+  padding: 18px 5%;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  font-weight: 670;
+  font-size: 20px;
+  letter-spacing: -0.7px;
+  gap: 5px;
+}
+.brand b,
+.local,
+.label,
+#legend {
+  color: var(--a);
+}
+.symbol {
+  background: var(--a);
+  border-radius: 10px;
+  color: #122b30;
+  font-size: 26px;
+  text-align: center;
+  width: 35px;
+  margin-right: 7px;
+  line-height: 35px;
+}
+main {
+  max-width: 1460px;
+  padding: 0 5%;
+  margin: auto;
+}
+.head {
+  padding: 24px 0;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 27px;
+  letter-spacing: -0.8px;
+  margin-bottom: 6px;
+}
+h2 {
+  font-size: 15px;
+  font-weight: 620;
+  overflow-wrap: anywhere;
+}
+#status,
+p,
+small,
+.meta,
+.settings,
+footer,
+#advice,
+.ends,
+.stats,
+#timeline span,
+.local {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.local {
+  color: var(--a);
+  margin-right: 8px;
+}
+button,
+select {
+  background: #1d2733;
+  border: 1px solid #34404f;
+  border-radius: 8px;
+  color: inherit;
+  font: 600 13px system-ui;
+  cursor: pointer;
+  padding: 10px 14px;
+}
+button:hover,
+button.active,
+select:hover {
+  border-color: #50887f;
+  color: var(--a);
+  background: #1c3537;
+}
+button.main {
+  background: var(--a);
+  color: #0e2828;
+  border-color: transparent;
+}
+button.main:hover {
+  background: #9ff3e6;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+input {
+  vertical-align: middle;
+  accent-color: var(--a);
+}
+select {
+  padding: 7px;
+  margin-left: 4px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(375px, 1fr);
+  gap: 18px;
+}
+section {
+  border-radius: 14px;
+  background: #141c26;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  min-width: 0;
+}
+section .bar {
+  border-bottom: 1px solid var(--line);
+  padding: 15px 19px;
+  min-height: 57px;
+}
+section button {
+  font-size: 12px;
+  padding: 7px 10px;
+}
+section .row {
+  gap: 6px;
+}
+#stage {
+  background:
+    radial-gradient(#222e39 1px, transparent 1px) 0 0/13px 13px,
+    #0e151d;
+  display: grid;
+  place-items: center;
+  min-height: 430px;
+  padding: 20px;
+  flex: 1;
+}
+.layout > section,
+aside {
+  display: flex;
+  flex-direction: column;
+}
+aside {
+  gap: 18px;
+}
+#photo {
+  position: relative;
+  max-width: 100%;
+}
+#frame {
+  display: block;
+  max-width: 100%;
+  max-height: 490px;
+  border-radius: 5px;
+}
+#box {
+  position: absolute;
+  outline: 2px solid var(--a);
+  box-shadow: 0 0 0 1px #113534 inset;
+}
+#box:after {
+  content: "FACE 01";
+  position: absolute;
+  bottom: 100%;
+  left: -2px;
+  padding: 3px 6px;
+  color: #08201c;
+  background: var(--a);
+  font: bold 10px monospace;
+  white-space: nowrap;
+}
+.bar.meta {
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+  min-height: 48px;
+  font-size: 12px;
+}
+.pill {
+  font: 12px monospace;
+  color: #a5b9d0;
+  background: #233040;
+  border-radius: 5px;
+  padding: 5px 8px;
+}
+.body {
+  padding: 21px;
+}
+.label {
+  font-size: 13px;
+}
+#score {
+  font-size: 44px;
+  font-weight: 630;
+  letter-spacing: -1.8px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+#mark {
+  font-size: 12px;
+  color: #ffcc8c;
+}
+.track {
+  height: 8px;
+  border-radius: 10px;
+  background: #2b3846;
+  overflow: hidden;
+  margin: 13px 0 5px;
+}
+#fill {
+  background: var(--a);
+  height: 100%;
+  border-radius: 10px;
+}
+.ends {
+  font-size: 11px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 17px 0;
+  font-size: 12px;
+}
+.stats strong {
+  display: block;
+  color: #ebf3fa;
+  font-size: 18px;
+  margin-top: 3px;
+}
+#caution {
+  border-left: 3px solid #e9bc77;
+  background: #2b2622;
+  color: #edcf9e;
+  padding: 12px 14px;
+  border-radius: 4px;
+}
+.explain {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 18px;
+}
+.explain p {
+  margin: 7px 0;
+}
+#map {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+}
+#crop {
+  width: 100%;
+  display: block;
+}
+#tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  position: absolute;
+  inset: 0;
+}
+#tiles button {
+  border: 1px solid #ffffff40;
+  padding: 0;
+  border-radius: 0;
+}
+#tiles button:hover {
+  outline: 2px solid white;
+  z-index: 1;
+}
+#timeline {
+  margin-top: 18px;
+}
+#strip {
+  display: flex;
+  overflow: auto;
+  gap: 10px;
+  padding: 14px;
+}
+#strip button {
+  min-width: 102px;
+}
+#strip img {
+  width: 100%;
+  height: 56px;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+.actions {
+  padding: 20px 0;
+}
+footer {
+  border-top: 1px solid var(--line);
+  padding: 18px 0 26px;
+  font-size: 12px;
+}
+#empty {
+  border: 1px dashed #49616c;
+  border-radius: 15px;
+  text-align: center;
+  padding: 110px 20px;
+  color: #c5d3df;
+}
+#empty p {
+  margin-top: 14px;
+}
+body.drag main {
+  outline: 2px dashed var(--a);
+}
+#status.error {
+  color: #ffaca5;
+}
+@media (max-width: 950px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  #stage {
+    min-height: 270px;
+  }
+  #frame {
+    max-height: 440px;
+  }
+  .local {
+    display: none;
+  }
+}
+@media (max-width: 520px) {
+  main {
+    padding: 0 12px;
+  }
+  .head {
+    padding: 16px 0;
+  }
+  .settings,
+  .row {
+    gap: 7px;
+  }
+  header {
+    padding: 14px;
+  }
+  .explain {
+    grid-template-columns: 92px 1fr;
+    gap: 12px;
+  }
+  .body {
+    padding: 15px;
+  }
+  .stats {
+    font-size: 11px;
+  }
+  #stage {
+    padding: 16px;
+  }
+  section .bar {
+    padding: 12px;
+  }
+  .stats strong {
+    font-size: 16px;
+  }
+  .explain small {
+    font-size: 11px;
+  }
+}

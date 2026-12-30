@@ -1,0 +1,258 @@
+[
+  {
+    "path": "real/real_05238.jpg",
+    "sha256": "7bcaff4e9bb5f7bd7203bd2d91b1ed41e65c0c4571bcda8197fda6804f796c0a"
+  },
+  {
+    "path": "fake/fake_05238.jpg",
+    "sha256": "51acb2b27914bd7c1eaa7dccc7a03344548bf3ba4cb39a90e3c45aa8a291ceec"
+  },
+  {
+    "path": "real/real_00912.jpg",
+    "sha256": "9ba35cafa91f5702387fafc8b04e6cd190e0a74f3656378ad9c3ce9de52d6ea8"
+  },
+  {
+    "path": "fake/fake_00912.jpg",
+    "sha256": "025dec1a21c4a059ce925a0e86f5667618eee78aee587b0016d4588bf8a8a8ae"
+  },
+  {
+    "path": "real/real_00204.jpg",
+    "sha256": "81dc2e6a501e90e3198199159b280b30e2b417f5e873ed41beb32ec10c9e10aa"
+  },
+  {
+    "path": "fake/fake_00204.jpg",
+    "sha256": "133de3d5910e24ee48edac85480731cb0f7b4e02a6ae56b7121bea3f62dfeb20"
+  },
+  {
+    "path": "real/real_02253.jpg",
+    "sha256": "cd32735cc185606a8ee063ffb2a416be9e3af3d9edbadc6247f380584ef648da"
+  },
+  {
+    "path": "fake/fake_02253.jpg",
+    "sha256": "cfba49b7571615d96f2db0178e5e1170c26d3e7403367eaffbbeb07be28ae67c"
+  },
+  {
+    "path": "real/real_02006.jpg",
+    "sha256": "ca207948c6377c8c5b2fe3fa146ac920550c0deaa99615089ef4434008e15483"
+  },
+  {
+    "path": "fake/fake_02006.jpg",
+    "sha256": "a206dbb42ae5fe7b325cd4d406918494baa44b21a5548f7692950dafe7ae6858"
+  },
+  {
+    "path": "real/real_01828.jpg",
+    "sha256": "8f8cdeb8e1e2b0f4dbd402a35419b3495cc1e99193ba0a7b1be79246f23f1304"
+  },
+  {
+    "path": "fake/fake_01828.jpg",
+    "sha256": "06c43acde51df5f5d83a249414b4eb3155e5c096c6b0a6fdd28b921d383b61a1"
+  },
+  {
+    "path": "real/real_01143.jpg",
+    "sha256": "065199b4882f46c66586ab5965bdc3945fbc58aa6ac4a05e35ba19eec61ef133"
+  },
+  {
+    "path": "fake/fake_01143.jpg",
+    "sha256": "b8e39afbe8f48ad097911ef3b393fd1c49e56d30b159ebe7b97732b4a007c348"
+  },
+  {
+    "path": "real/real_00839.jpg",
+    "sha256": "25e8bcb9f126302b40aca83bead5a29e99d5047ed850d760a289fe3ac4357b9f"
+  },
+  {
+    "path": "fake/fake_00839.jpg",
+    "sha256": "610565b96bd5526b718f3e9c9b695019cf1c18c0f0a17b52625e99b5a165bd22"
+  },
+  {
+    "path": "real/real_04467.jpg",
+    "sha256": "1245cc62022c225a4de633b9d9f7108e34196378d48378b9ea13eb7d3f368a3a"
+  },
+  {
+    "path": "fake/fake_04467.jpg",
+    "sha256": "31045f2ae133046647d67d66392fc2e7cdc5b96235efb9bd31662a01eda2a7cd"
+  },
+  {
+    "path": "real/real_00712.jpg",
+    "sha256": "4622b6061e2daf05cd670d395c139a560c634f2bb2830914ed8637af5ea42615"
+  },
+  {
+    "path": "fake/fake_00712.jpg",
+    "sha256": "bdc538a6b46f2879abc4b1317b3a5dc82cd64d5b9715092e5fb0b7a896a07572"
+  },
+  {
+    "path": "real/real_04837.jpg",
+    "sha256": "89215d0595d042fe64f0a2917b227e0ee594db536765874e4a5ffb68c91e726c"
+  },
+  {
+    "path": "fake/fake_04837.jpg",
+    "sha256": "b1cba2636d628912d83ca4f8b7d1726d2c82bdd3ecaf847ec817d9b6ec716a23"
+  },
+  {
+    "path": "real/real_03456.jpg",
+    "sha256": "6b8c4cf95030d1725821476afcdff0fa85c6217935d8397af33b48387bae2b8f"
+  },
+  {
+    "path": "fake/fake_03456.jpg",
+    "sha256": "161d257cd1d661b91bd85319133aba53c238af69ce0b525a7904ff311bf431c0"
+  },
+  {
+    "path": "real/real_00260.jpg",
+    "sha256": "1771cf2da2fe0f1a9c12b274fb6bab2202d468051efc53715dea593f81f8832d"
+  },
+  {
+    "path": "fake/fake_00260.jpg",
+    "sha256": "35748089bcb88db721ce4b035d289b02ab51dcfe160ff2b5d0621aff615a53ab"
+  },
+  {
+    "path": "real/real_00244.jpg",
+    "sha256": "48ee699de4f19cfb053f7cf23b95b0f3b46bee19cbe120d81f8e37f94518a8ef"
+  },
+  {
+    "path": "fake/fake_00244.jpg",
+    "sha256": "9671e58afe959323e9e1ab2772b2dff6580d65ccc837237214a755bbc553d575"
+  },
+  {
+    "path": "real/real_00767.jpg",
+    "sha256": "7b341f9a3f0e9bbad2974f60b7af9b3b84aba426ae7e312492ec6dccf5f14cab"
+  },
+  {
+    "path": "fake/fake_00767.jpg",
+    "sha256": "51450bf667cf1aa38cca55d05bb68ddc9ded05f998aad7d3d4c7f9aca8447362"
+  },
+  {
+    "path": "real/real_01791.jpg",
+    "sha256": "8e6cae6c7ecd85fc65cd70a297f0adeaefa1c16f2a044e7f99af63405b3c4659"
+  },
+  {
+    "path": "fake/fake_01791.jpg",
+    "sha256": "2186d149ee5627825fd8e07a7d826f0281820e1735e7030b9e30fba4304e4062"
+  },
+  {
+    "path": "real/real_01905.jpg",
+    "sha256": "9c0042df3ae9551046e02922e555a8f0b6075be8a21d142382cdeaada292ece3"
+  },
+  {
+    "path": "fake/fake_01905.jpg",
+    "sha256": "3ad71efe07c6f87191960055293bfc1a52e60705fd892f57e8dfa8c0d4da4825"
+  },
+  {
+    "path": "real/real_04139.jpg",
+    "sha256": "89ad243280d7344b0ae6c51340d530e0bd993369347ee165b110e04fb8ce1d5f"
+  },
+  {
+    "path": "fake/fake_04139.jpg",
+    "sha256": "bc8080c5167054a7f5cacc7d7560ddd44774756032a13f4e693e922d8e37aa72"
+  },
+  {
+    "path": "real/real_04931.jpg",
+    "sha256": "0a387ab37466dfbbeb2581803fb7aa6e1f53919af19a0db93fba1bc8c6001e7c"
+  },
+  {
+    "path": "fake/fake_04931.jpg",
+    "sha256": "1e92f76805e55db4db679efdabd9ddf654fdf14da69d90c09552f588f762e3e1"
+  },
+  {
+    "path": "real/real_00217.jpg",
+    "sha256": "ac5eced7e7977fffd30efc62cff563a05c8400f8f35a97f88ccab2c08102153c"
+  },
+  {
+    "path": "fake/fake_00217.jpg",
+    "sha256": "c1465312e8acf387430a7241b322761e9fb25d0ae2065df99cb24648f3370998"
+  },
+  {
+    "path": "real/real_04597.jpg",
+    "sha256": "9b791a21dfb43a295802d147c61fdc9dd3dd38b1503d12b8d89835327eb19d51"
+  },
+  {
+    "path": "fake/fake_04597.jpg",
+    "sha256": "b0f599353a840114f460c685c0791b908346575a93fc366dbe64b9d9d1db73e0"
+  },
+  {
+    "path": "real/real_01628.jpg",
+    "sha256": "a6a4602bff89a7d0a7227c2a3b08d8995e907e604aa3d0a26c70e818e2301b61"
+  },
+  {
+    "path": "fake/fake_01628.jpg",
+    "sha256": "ebcbf4f170e85610e8d0be47972fae630e513e4ec793796b3362b4eb205905a8"
+  },
+  {
+    "path": "real/real_05323.jpg",
+    "sha256": "18bd53350e96cacca25f91a1b09a2050030e5c20fa6dfbce9d957bc097f90d42"
+  },
+  {
+    "path": "fake/fake_05323.jpg",
+    "sha256": "7d11db9dc54c6592e2d0d5dbd342153401e70cd9937139797e3586edc2c48c72"
+  },
+  {
+    "path": "real/real_04464.jpg",
+    "sha256": "264d8fc29543c331275caa834a2c206927368d42b9d3e0e97198c25c7e64f021"
+  },
+  {
+    "path": "fake/fake_04464.jpg",
+    "sha256": "218ab051f4f1a838b35cf7d1cd31664bce31b8fc2d848769f734a20352453782"
+  },
+  {
+    "path": "real/real_03436.jpg",
+    "sha256": "0d66a7b488a227f3a709ef3ba780a325cde59eca573af20931532af455603a7e"
+  },
+  {
+    "path": "fake/fake_03436.jpg",
+    "sha256": "8fb9768b3a8353139015f7afc8aab644596a827927caa5065b5091b82c24a93b"
+  },
+  {
+    "path": "real/real_01805.jpg",
+    "sha256": "a7965ed7d14a0b37d6eeaf2788068fbd02e29fd23d7531a04e7dadaf9c6b0173"
+  },
+  {
+    "path": "fake/fake_01805.jpg",
+    "sha256": "2bd8c4a3cfe3f54091028f72e2f78687964ab7360f60168d6cf3da3ee0543b68"
+  },
+  {
+    "path": "real/real_03679.jpg",
+    "sha256": "01d184e2a261de1f2702e4b1923f1fe3a125209371c08a8632097c870fd57394"
+  },
+  {
+    "path": "fake/fake_03679.jpg",
+    "sha256": "1a6935338575cd2d5b0f6d6f9f4fe0d489968a798fbc576be13a6a51e9839c9a"
+  },
+  {
+    "path": "real/real_04827.jpg",
+    "sha256": "5d82c50eadefc7b5019f03b868f08062ab0ce13e026ae447a8be8be6ac3b0c8d"
+  },
+  {
+    "path": "fake/fake_04827.jpg",
+    "sha256": "746aa761b5128f89fed4349e9b3cedda78345bdc60b6d6276c2bccbfd53a5cfd"
+  },
+  {
+    "path": "real/real_02278.jpg",
+    "sha256": "354dbf52ab1eae888fb6ee4ac56d62d58abc634b109d235011d44703535b9612"
+  },
+  {
+    "path": "fake/fake_02278.jpg",
+    "sha256": "2a4e5b03b94006582996c81fe661532637c87a184050e64c15a5566f53fdd5a6"
+  },
+  {
+    "path": "real/real_00053.jpg",
+    "sha256": "85b0a2f6d004d7ecb6c986d263c94948675e9686483cbdd7ae87998ea57041af"
+  },
+  {
+    "path": "fake/fake_00053.jpg",
+    "sha256": "65be9ab510dfa8b05c3c33dd00c92548885fb290780648ece989a2da1c910495"
+  },
+  {
+    "path": "real/real_01307.jpg",
+    "sha256": "f7b3968c6dd80c9fbde6f3b19665753bddecd67fae4d6d4bf24f6d542ca2537e"
+  },
+  {
+    "path": "fake/fake_01307.jpg",
+    "sha256": "2dd966b9c223c5cb728a381e114489775a6fd7668b97f77017bf11cfb267ccc4"
+  },
+  {
+    "path": "real/real_03462.jpg",
+    "sha256": "da271c40e1b68d3560e0841a7ff9e8b07fb94179347cdd8e5aa2287537d35b48"
+  },
+  {
+    "path": "fake/fake_03462.jpg",
+    "sha256": "e33b6d50040bd8664fc1696e716b7fac756e3e4b3fd55db7925c891a19cf6069"
+  }
+]
